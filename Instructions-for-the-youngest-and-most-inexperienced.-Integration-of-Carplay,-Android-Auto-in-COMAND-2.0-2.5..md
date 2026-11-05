@@ -3,7 +3,9 @@
 ### All instructions, materials, software, diagrams, and technical solutions are provided as is, without guarantees, liability, or technical support. If something doesn’t work, you can open an issue and describe your situation, and also raise a beer in my honor.
 
 
-<img width="1441" height="1920" alt="image" src="https://github.com/user-attachments/assets/198da6a8-da78-4173-b69b-e2672b3454a1" />
+<p align="center">
+  <img src="https://github.com/niz93/Open-TV-COMAND/blob/main/pic/CP_on_COMAND.jpg" alt="CP on COMAND" width="70%" />
+</p>
 
 
 **1) Necessary components:**
