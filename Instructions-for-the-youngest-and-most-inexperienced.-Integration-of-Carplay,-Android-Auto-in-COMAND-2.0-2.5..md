@@ -114,7 +114,7 @@ The entire kit connects ONLY to the C1 and C2 connectors and does not require an
 
 **7.2) [Automated DFU STM32 flash update from Linux](https://github.com/niz93/Open-TV-COMAND/tree/main#prerequisites-dfu-stm32-flash)**
 
-**7.3) Touch panel**
+**[7.3) Touch pane](https://github.com/niz93/Open-TV-COMAND/wiki/Touch-panel-for-COMAND-2.0)l**
 
 
 
