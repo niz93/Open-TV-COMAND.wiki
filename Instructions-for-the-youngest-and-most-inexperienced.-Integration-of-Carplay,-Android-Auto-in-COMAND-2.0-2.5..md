@@ -16,7 +16,7 @@
 
 1.3) Memory card from 16GB micro SD — recommended Samsung EVO
 
-1.4) For Carplay [MFi Authentication](https://github.com/f-io/LIVI/discussions/346) chip OR [any adapter compatible with ](https://github.com/f-io/LIVI/blob/main/LIVI-LINK.md)
+1.4) For Carplay [MFi Authentication](https://github.com/f-io/LIVI/discussions/346) chip OR [any adapter compatible with LIVI Link](https://github.com/f-io/LIVI/blob/main/LIVI-LINK.md)
 
 1.5) HDMI — VGA Adapter 
 
