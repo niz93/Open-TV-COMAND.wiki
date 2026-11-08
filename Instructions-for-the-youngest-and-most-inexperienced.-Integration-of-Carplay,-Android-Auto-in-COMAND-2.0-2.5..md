@@ -50,7 +50,10 @@
 
 1.20) Mounting wires with a cross‑section of 0.5 mm²
 
-<img width="1280" height="956" alt="image" src="https://github.com/user-attachments/assets/5e60ecce-482a-4575-87ca-baa0b54c5aa0" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5e60ecce-482a-4575-87ca-baa0b54c5aa0" width="70%" />
+</p>
+
 
 **2) [Preparing CANable/CandleLight/Klipper/UCAN ](https://github.com/niz93/Open-TV-COMAND#how-to-use)**
 
@@ -58,11 +61,15 @@
 
 **4) The rest of the wiring**
 
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/a2eba217-7007-4045-b7cc-02fc8d25d530" />
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a2eba217-7007-4045-b7cc-02fc8d25d530"  width="70%" />
+</p>
 
 
-<img width="746" height="758" alt="image" src="https://github.com/user-attachments/assets/073fd777-2b43-4877-9a01-83e989eeb064" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/073fd777-2b43-4877-9a01-83e989eeb064"  width="70%" />
+</p>
 
 **4.1) Power supply**
 
@@ -75,10 +82,14 @@ pin 01 Wake up (BOSCH CAN) — EN mikrotik apa-1
 Connect a cut USB cable to the power output of the mikrotik apa-1.
 
 
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/c57a0fac-e20e-4dc0-a55c-47f6475ca6fd" />
 
-<img width="960" height="1280" alt="photo_2026-08-19_23-29-54 (2)" src="https://github.com/user-attachments/assets/f7083b9b-6af1-4769-9f7f-63f873cdc69e" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c57a0fac-e20e-4dc0-a55c-47f6475ca6fd"  width="70%" />
+</p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f7083b9b-6af1-4769-9f7f-63f873cdc69e"  width="70%" />
+</p>
 
 **4.2 CAN**
 
@@ -106,15 +117,17 @@ Choose the options that you have installed. It is recommended to select the opti
 
 The entire kit connects ONLY to the C1 and C2 connectors and does not require any additional connections. In the W209 body, the kit fits perfectly under the COMAND in the climate control niche and does not conflict with other devices, and there are no abnormal overheating issues.
 
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/22480b42-c1c1-4f7d-98fc-f5d33767e90d" />
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/22480b42-c1c1-4f7d-98fc-f5d33767e90d"  width="70%" />
+</p>
 **7) Option**
 
 **7.1) ASCII text on IC, vehicle telemetry - [LiviToSerial script](https://github.com/niz93/Open-TV-COMAND/tree/main#install-livitoserial-script)**
 
 **7.2) [Automated DFU STM32 flash update from Linux](https://github.com/niz93/Open-TV-COMAND/tree/main#prerequisites-dfu-stm32-flash)**
 
-**[7.3) Touch pane](https://github.com/niz93/Open-TV-COMAND/wiki/Touch-panel-for-COMAND-2.0)l**
+**7.3) [Touch panel](https://github.com/niz93/Open-TV-COMAND/wiki/Touch-panel-for-COMAND-2.0)**
 
 
 
