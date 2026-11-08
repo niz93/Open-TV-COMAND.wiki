@@ -9,7 +9,7 @@ Next, remove the backlight and matrix controller from the display along with the
 
 
 <p align="center">
-  <img src="ttps://github.com/user-attachments/assets/b7261e71-5c7f-43b2-b6ee-07e4026434e7" width="70%" />
+  <img src="https://github.com/user-attachments/assets/b7261e71-5c7f-43b2-b6ee-07e4026434e7" width="70%" />
 </p>
 
 
