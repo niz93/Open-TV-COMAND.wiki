@@ -87,9 +87,6 @@ Connect a cut USB cable to the power output of the mikrotik apa-1.
   <img src="https://github.com/user-attachments/assets/c57a0fac-e20e-4dc0-a55c-47f6475ca6fd"  width="70%" />
 </p>
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/f7083b9b-6af1-4769-9f7f-63f873cdc69e"  width="70%" />
-</p>
 
 **4.2 CAN**
 
@@ -121,6 +118,7 @@ The entire kit connects ONLY to the C1 and C2 connectors and does not require an
 <p align="center">
   <img src="https://github.com/user-attachments/assets/22480b42-c1c1-4f7d-98fc-f5d33767e90d"  width="70%" />
 </p>
+
 **7) Option**
 
 **7.1) ASCII text on IC, vehicle telemetry - [LiviToSerial script](https://github.com/niz93/Open-TV-COMAND/tree/main#install-livitoserial-script)**
