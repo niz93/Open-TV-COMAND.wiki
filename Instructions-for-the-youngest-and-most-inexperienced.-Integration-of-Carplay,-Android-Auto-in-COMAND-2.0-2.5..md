@@ -57,9 +57,9 @@
 </p>
 
 
-**2) [Preparing CANable/CandleLight/Klipper/UCAN ](https://github.com/niz93/Open-TV-COMAND#how-to-use)**
+**2) [Preparing CANable/CandleLight/Klipper/UCAN ](https://github.com/niz93/Open-TV-COMAND#initial-installation-via-usb-dfu)**
 
-**3) [Preparation of the VGA‑COMAND H‑V to S synk adapter ](https://github.com/niz93/Open-TV-COMAND/tree/main/EDID#h-v-to-s-synk)**
+**3) [Preparation of the VGA‑COMAND H‑V to S synk adapter ](https://github.com/niz93/Open-TV-COMAND/blob/main/EDID/README.md#hsyncvsync-to-composite-sync)**
 
 **4) The rest of the wiring**
 
