@@ -10,7 +10,9 @@
 
 **1) Necessary components:**
 
-1.1) Single-board PC RPi of any modification from 512MB
+1.1) - Raspberry Pi supported by [LIVI](https://github.com/f-io/LIVI).
+  Please refer to the LIVI documentation for current hardware
+  requirements and supported Raspberry Pi models.
 
 1.2) Metal housing for RPi 
 
@@ -73,11 +75,15 @@
 
 **4.1) Power supply**
 
-Connector C1
-pin 05 — power CD changer — GND mikrotik apa-1
-pin 06 + power CD changer — IN mikrotik apa-1
-Connector C2
-pin 01 Wake up (BOSCH CAN) — EN mikrotik apa-1
+
+
+COMAND connector| Pin | Signal | APA-1 connection
+-- | -- | -- | --
+C1 | 05 | CD changer ground | GND
+C1 | 06 | CD changer supply | IN
+C2 | 01 | Wake-up | EN
+
+
 
 Connect a cut USB cable to the power output of the mikrotik apa-1.
 
@@ -99,7 +105,7 @@ pin 18 BOSCH CAN Hi — H CAN-USB
 pin 02 TV sound on the right — 3.5 mm
 pin 03 TV sound GND — 3.5 mm
 pin 11 TV sound on the left — 3.5 mm
-pin 11 TV sound screen — 3.5 mm
+pin 12 TV sound shield — 3.5 mm
 
 
 **5) [Preparing RPi](https://github.com/f-io/LIVI#installation)**
@@ -121,7 +127,7 @@ The entire kit connects ONLY to the C1 and C2 connectors and does not require an
 
 **7) Option**
 
-**7.1) ASCII text on IC, vehicle telemetry - [LiviToSerial script](https://github.com/niz93/Open-TV-COMAND/tree/main#install-livitoserial-script)**
+**7.1) ASCII text on IC, vehicle telemetry - [LiviToSerial script](https://github.com/niz93/Open-TV-COMAND/tree/main/LIVI%20integration#installation-example-for-raspberry-pi-user-pi)**
 
 **7.2) [Automated DFU STM32 flash update from Linux](https://github.com/niz93/Open-TV-COMAND/tree/main#prerequisites-dfu-stm32-flash)**
 
